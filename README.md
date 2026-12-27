@@ -30,4 +30,5 @@ I’m a Computer Science and Engineering student at **Daffodil International Uni
 
 ## 📫 Contact
 
-GitHub: [mohammadsami-cse](https://github.com/mohammadsami-cse)
+- Email: [samiulalam344@gmail.com](mailto:samiulalam344@gmail.com)
+- GitHub: [mohammadsami-cse](https://github.com/mohammadsami-cse)
